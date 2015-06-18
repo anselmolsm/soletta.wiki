@@ -1,1 +1,2 @@
-Welcome to the soletta wiki.
+# Comunity
+IRC: #soletta (freenode)
