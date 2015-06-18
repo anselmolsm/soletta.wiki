@@ -1,1 +1,1 @@
-Welcome to the soletta wiki!
+Welcome to the soletta wiki.
