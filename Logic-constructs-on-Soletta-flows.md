@@ -123,7 +123,7 @@ while (true) {
 }
 ```
 
-Here we do not act on the loop extreme values, but on a middle one, so the int/equal nodes idiom has to be used. One would feel tempted to write something like what follows to translate it:
+Here we do not act on the loop's extreme values, but on a middle one, so the int/equal nodes idiom has to be used. One would feel tempted to write something like what follows to translate it:
 
 ```
 timer(timer:interval=TIMEOUT)
