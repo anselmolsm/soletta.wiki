@@ -16,7 +16,7 @@ for (int i = MIN_VAL; i < MAX_VAL; i++) {
 
 The nodes that directly map to those constructs are the accumulator ones. They got an ``INC`` input port that, upon receiving a packet, will update its internal state and output a new value at the ``OUT`` port. This output value could, then, have the role of the ``i`` variable.
 
-The first limitation on flow logic we get is on emulating a repeating loop with an action that only takes the time of its own computation (the ``do_something()`' part). The "flow way" of writing that would be to chain a series of nodes doing the repeating steps in sequence. However, if that inner computation involves a timeout, we can mimic the original procedural behavior with the joint work of accumulator and timer nodes:
+The first limitation on flow logic we get is on emulating a repeating loop with an action that only takes the time of its own computation (the ``do_something()`` part). The "flow way" of writing that would be to chain a series of nodes doing the repeating steps in sequence. However, if that inner computation involves a timeout, we can mimic the original procedural behavior with the joint work of accumulator and timer nodes:
 
 ```
 for (int i = MIN_VAL; i < MAX_VAL; i++) {
