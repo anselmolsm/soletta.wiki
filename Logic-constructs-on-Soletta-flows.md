@@ -137,15 +137,15 @@ timer OUT -> INC acc
 comp OUT -> IN _(boolean/filter) TRUE -> IN do_something_else
 ```
 
-The problem, here, is that ``do_something()``, at the round the comparison outputs true, will have its packet delivered to it before the other function! That is because the former has a shorter path from the accumulator to it. The following figure illustrates that last from in a more pictorial way:
+The problem, here, is that ``do_something()``, at the round the comparison outputs true, will have its packet delivered to it before the other function! That is because the former has a shorter path from the accumulator to it. The following figure illustrates that last ``.fbp`` file in a more pictorial way:
 
-IMAGE1
+![Flow with "race condition"](images/logic_construct_fig_00.png)
 
 The way Soletta works, every time a packet arrives at a node and is processed, every output port that may send new packets will do so in the order of connections declared. The process goes on this way but, when one sends a packet, it goes in a packet queue (so the order is always preserved), and only on a next internal processing loop, the sent packages of past rounds are processed again to produce new output port packets. 
 
 This must never be a concern to the user using flow programming in its pure form, i.e., not dealing with logic and timing on the flow. Since we're explaining the traps one might fall in while doing this abuse, we have to expose the reasons. Here is another trick to surpass that:
 
-IMAGE2
+![Flow without "race condition"](images/logic_construct_fig_01.png)
 
 By using a converter/empty-to-int node to store a state, not just to convert values, we delay the value delivered to ``do_something()`` but keep the value we wanted to it on every iteration (``OUTPUT_VALUE`` port will only store the new value, with no new packets produced, while the ``IN`` port will pass on the current state). This trick can be used with other packet types, naturally, by using other converters.
 
