@@ -25,7 +25,7 @@ for (int i = MIN_VAL; i < MAX_VAL; i++) {
 }
 ```
 
-Here, since we got a timed repetition of the steps, we can achieve the same functionality in a flow by combining a timer and an accumulator:
+Here, since we got a timed repetition of the steps, we can achieve the same functionality in a flow like that:
 
 ```
 timer(timer:interval=TIMEOUT)
