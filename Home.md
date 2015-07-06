@@ -1,5 +1,6 @@
 # Community
-IRC: #soletta (freenode)
+ * IRC: #soletta (freenode)
+ * Mail lists: http://lists.solettaproject.org
 
 # Contributing
 
