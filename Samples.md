@@ -26,7 +26,8 @@ It is an example of:
 *Diagram*:
 
 ![calamari-led.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/minnow-calamari/calamari-led.svg "calamari-led")
-This sample uses the Calamari's lever to change the intensity of the light of LED1 and LED2. Their light intensity should change from 0 to maximum.
+
+*Expected behavior/results*: This sample uses the Calamari's lever to change the intensity of the light of LED1 and LED2. Their light intensity should change from 0 to maximum.
 
 ### calamari-rgb-led.fbp
 
@@ -34,7 +35,7 @@ This sample uses the Calamari's lever to change the intensity of the light of LE
 
 ![calamari-rgb-led.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/minnow-calamari/calamari-rgb-led.svg "calamari-rgb-led")
 
-The Calamari lure has a RGB led, identified as LED3 on the board. Running this sample should make this LED blink, changing colors.
+*Expected behavior/results*: The Calamari lure has a RGB led, identified as LED3 on the board. Running this sample should make this LED blink, changing colors.
 
 ### calamari-buttons-rgb-led.fbp
 
@@ -42,7 +43,7 @@ The Calamari lure has a RGB led, identified as LED3 on the board. Running this s
 
 ![calamari-buttons-rgb-led.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/minnow-calamari/calamari-buttons-rgb-led.svg "calamari-buttons-rgb-led")
 
-This sample assigns each one of the buttons (S1, S2 and S3) to a color of the RGB led. Pressing S1 should make the LED red, S2 green and S3 blue. An output is generated in the console, identifying which button was pressed.
+*Expected behavior/results*: This sample assigns each one of the buttons (S1, S2 and S3) to a color of the RGB led. Pressing S1 should make the LED red, S2 green and S3 blue. An output is generated in the console, identifying which button was pressed.
 
 ###calamari-lever.fbp
 
@@ -50,20 +51,24 @@ This sample assigns each one of the buttons (S1, S2 and S3) to a color of the RG
 
 ![calamari-lever.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/minnow-calamari/calamari-lever.svg "calamari-lever")
 
-In this sample, the 7 segments display shows a number (in hexadecimal) from 0 to 15, depending on the position of the lever. So, moving the lever should change the value displayed by the 7seg display.
+*Expected behavior/results*: In this sample, the 7 segments display shows a number (in hexadecimal) from 0 to 15, depending on the position of the lever. So, moving the lever should change the value displayed by the 7seg display.
 
 ## src/samples/flow/basics/    
 
 ###fibonacci.fbp
-Outputs the fibonacci sequence until an integer overflow occurs. Also, can be interrupted using CTRL+C. See comments in fbp file fore more details.
+
+*Expected behavior/results*: Outputs the fibonacci sequence until an integer overflow occurs. Also, can be interrupted using CTRL+C. See comments in fbp file fore more details.
 
 ###simple.fbp
-Outputs 2 boolean values per second, one the negation of the another. There are details in the comments in the fbp file.
+
+*Expected behavior/results*: Outputs 2 boolean values per second, one the negation of the another. There are details in the comments in the fbp file.
 
 ###cmdline-args.fbp
-Outputs the command line arguments received, including argv[0]. More details in the comments in the fbp file.
+
+*Expected behavior/results*: Outputs the command line arguments received, including argv[0]. More details in the comments in the fbp file.
 
 ## src/samples/flow/foosball/ (Depends on GTK+ 3)  
 
 ###foosball.fbp
-Shows a GTK-based application which is a score controller for a foosball match. Goals are computed when the pusbuttons are pressed. When any of the scores reach 5, a team is declared the winner (red/yellow_won_output on) and cheer_output turns on. Pressing reset resets the score and gtk/led states.
+
+*Expected behavior/results*: Shows a GTK-based application which is a score controller for a foosball match. Goals are computed when the pusbuttons are pressed. When any of the scores reach 5, a team is declared the winner (red/yellow_won_output on) and cheer_output turns on. Pressing reset resets the score and gtk/led states.
