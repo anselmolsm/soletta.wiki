@@ -1,5 +1,3 @@
-# Samples
-
 ## src/samples/flow/minnow-calamari/ - Minnowboard Max, Calamari Lure samples  
 
 ### calamari-7seg.fbp
