@@ -18,11 +18,6 @@ It is an example of:
 
 ![calamari-7seg.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/minnow-calamari/calamari-7seg.svg "calamari-7seg")
 
-```
-.-------.          .-------------.           .---------------.
-| timer |OUT--->INC| accumulator |OUT-->VALUE| SevenSegments |
-`-------'          `-------------'           `---------------'
-```
  
 *Expected behavior/results*: Upon the sample execution, the seven segments display must start to display hexadecimal numbers, from 0 to F, one per second.
 
