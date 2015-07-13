@@ -57,6 +57,10 @@ It is an example of:
 
 ###fibonacci.fbp
 
+*Diagram*:
+
+![fibonacci.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/basics/fibonacci.svg "fibonacci")
+
 *Expected behavior/results*: Outputs the fibonacci sequence until an integer overflow occurs. Also, can be interrupted using CTRL+C. See comments in fbp file fore more details.
 
 ###simple.fbp
