@@ -81,9 +81,9 @@ It is an example of:
 
 ###foosball.fbp
 
-*Diagram*:
+*Diagrams*:
 
+![tracker.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/foosball/tracker.svg "tracker")
 ![foosball.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/foosball/foosball.svg "foosball")
-
 
 *Expected behavior/results*: Shows a GTK-based application which is a score controller for a foosball match. Goals are computed when the pusbuttons are pressed. When any of the scores reach 5, a team is declared the winner (red/yellow_won_output on) and cheer_output turns on. Pressing reset resets the score and gtk/led states.
