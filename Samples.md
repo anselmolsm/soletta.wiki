@@ -65,14 +65,25 @@ It is an example of:
 
 ###simple.fbp
 
+*Diagram*:
+
+![simple.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/basics/simple.svg "simple")
 *Expected behavior/results*: Outputs 2 boolean values per second, one the negation of the another. There are details in the comments in the fbp file.
 
 ###cmdline-args.fbp
 
+*Diagram*:
+
+![cmdline-args.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/basics/cmdline-args.svg "cmdline-args")
 *Expected behavior/results*: Outputs the command line arguments received, including argv[0]. More details in the comments in the fbp file.
 
 ## src/samples/flow/foosball/ (Depends on GTK+ 3)  
 
 ###foosball.fbp
+
+*Diagram*:
+
+![foosball.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/foosball/foosball.svg "foosball")
+
 
 *Expected behavior/results*: Shows a GTK-based application which is a score controller for a foosball match. Goals are computed when the pusbuttons are pressed. When any of the scores reach 5, a team is declared the winner (red/yellow_won_output on) and cheer_output turns on. Pressing reset resets the score and gtk/led states.
