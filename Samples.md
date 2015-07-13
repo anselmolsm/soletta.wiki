@@ -83,7 +83,7 @@ It is an example of:
 
 *Diagrams*:
 
- * tracker:
+ * Tracker node:
 ![tracker.svg](http://solettaproject.github.io/soletta/svg/src/samples/flow/foosball/tracker.svg "tracker")
 
  * foosball:
