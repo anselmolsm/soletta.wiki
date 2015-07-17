@@ -1,4 +1,4 @@
-* [[Samples:Basic]]
+* [[Samples:Basics]]
 * [[Samples:C API]]
 * [[Samples:Calamari Lure]] (MinnowBoard MAX)
 * [[Samples:Foosball]]
