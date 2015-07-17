@@ -1,3 +1,3 @@
 * [[Basic samples]]
-* MinnowBoard Max - [[Calamari Lure samples]]
+* [[Calamari Lure samples]] (MinnowBoard Max)
 * [[Foosball sample]]
