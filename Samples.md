@@ -1,4 +1,11 @@
 * [[Samples:Basic]]
-* [[Samples:Calamari Lure]] (MinnowBoard Max)
+* [[Samples:C API]]
+* [[Samples:Calamari Lure]] (MinnowBoard MAX)
 * [[Samples:Foosball]]
 * [[Samples:Galileo Grove Kit]]
+* [[Samples:GTK gallery]]
+* [[Samples:I/O]]
+* [[Samples:Led strip]]
+* [[Samples:Misc]]
+* [[Samples:OIC]]
+* [[Samples:Unix Socket]]
