@@ -1,7 +1,7 @@
 Calamari Lure samples
-### src/samples/flow/minnow-calamari/
+### [src/samples/flow/minnow-calamari/](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/)
 
-### calamari-7seg.fbp
+### [calamari-7seg.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-7seg.fbp)
 
 Uses a timer to loop an accumulator from 0 to 15 and display using
 Intel MinnowBoard's Calamari Lure 7-segment display.
@@ -21,7 +21,7 @@ It is an example of:
 *Expected behavior/results*: Upon the sample execution, the seven segments display must start to display hexadecimal numbers, from 0 to F, one per second.
 
 
-### calamari-led.fbp
+### [calamari-led.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-led.fbp)
 
 *Diagram*:
 
@@ -29,7 +29,7 @@ It is an example of:
 
 *Expected behavior/results*: This sample uses the Calamari's lever to change the intensity of the light of LED1 and LED2. Their light intensity should change from 0 to maximum.
 
-### calamari-rgb-led.fbp
+### [calamari-rgb-led.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-rgb-led.fbp)
 
 *Diagram*:
 
@@ -37,7 +37,7 @@ It is an example of:
 
 *Expected behavior/results*: The Calamari lure has a RGB led, identified as LED3 on the board. Running this sample should make this LED blink, changing colors.
 
-### calamari-buttons-rgb-led.fbp
+### [calamari-buttons-rgb-led.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-buttons-rgb-led.fbp)
 
 *Diagram*:
 
@@ -45,7 +45,7 @@ It is an example of:
 
 *Expected behavior/results*: This sample assigns each one of the buttons (S1, S2 and S3) to a color of the RGB led. Pressing S1 should make the LED red, S2 green and S3 blue. An output is generated in the console, identifying which button was pressed.
 
-###calamari-lever.fbp
+### [calamari-lever.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-lever.fbp)
 
 *Diagram*:
 
