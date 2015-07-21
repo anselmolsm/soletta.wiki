@@ -1,3 +1,7 @@
+Soletta's code is accompanied by samples that demonstrates the usage of node types in several scenarios.
+Some of these examples are meant to be executed on specific board (e.g. MinnowBoard, Galileo), while other
+ones run on desktop computers running Linux (e.g. GTK gallery). The samples are divided in categories, as follows:
+
 * [[Samples:Basics]]
 * [[Samples:C API]]
 * [[Samples:Calamari Lure]] (MinnowBoard MAX)
