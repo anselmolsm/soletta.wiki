@@ -1,6 +1,6 @@
-### src/samples/flow/basics/    
+### [src/samples/flow/basics/](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/)
 
-###fibonacci.fbp
+###[fibonacci.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/fibonacci.fbp)
 
 *Diagram*:
 
@@ -8,14 +8,14 @@
 
 *Expected behavior/results*: Outputs the fibonacci sequence until an integer overflow occurs. Also, can be interrupted using CTRL+C. See comments in fbp file fore more details.
 
-###simple.fbp
+###[simple.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/simple.fbp)
 
 *Diagram*:
 
 ![simple.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/basics/simple.svg "simple")
 *Expected behavior/results*: Outputs 2 boolean values per second, one the negation of the another. There are details in the comments in the fbp file.
 
-###cmdline-args.fbp
+###[cmdline-args.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/cmdline-args.fbp)
 
 *Diagram*:
 
